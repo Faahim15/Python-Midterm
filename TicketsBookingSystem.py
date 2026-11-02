@@ -1,4 +1,5 @@
 import utils.session
+import utils.transport
 class Star_cinema:
     hall_list =[]
 
